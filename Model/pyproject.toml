@@ -1,0 +1,10 @@
+[project]
+name = "model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "inference[yolov8]>=1.0.2",
+    "opencv-python>=4.10.0.84",
+]

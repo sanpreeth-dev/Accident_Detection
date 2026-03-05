@@ -1,0 +1,33 @@
+# ── Environment & Secrets ──
+.env
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# ── Node ──
+node_modules/
+dist/
+
+# ── Model weights (too large for git) ──
+Model/weights/
+*.pt
+
+# ── Uploads ──
+Backend/uploads/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── UV lock files (optional) ──
+*.lock
+
+# ── Test videos (large) ──
+*.mp4
